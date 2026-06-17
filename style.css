@@ -1,31 +1,306 @@
 *{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    font-family: "Lucida Console", "Courier New", monospace;
 }
-.circle{
-    height: 70px;
-    width: 70px;
-    border-radius: 100%;
-    background-color: black;
+header{
+    width: 100%;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 5px 3px rgba(0, 0, 0, 0.1);
 }
-.flex{
-    display: flex;
-    gap: 40px;
-    text-align: center;
-    color: white;
+.nav-container{
     width: 90%;
-    margin-left: auto;
-    margin-right: auto;
+    display: flex;
+    justify-self: center;
+    color: black;
+    justify-content:space-between ;
+    padding: 10px;
+}
+.logo{
+    display: flex;
+    gap: 10px;
+}
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+.logo h3{
+    font-size: 20px;
+    font-weight: 900 bolder;
+    margin-top: 5px;
+}
+nav ul{
+    display: flex;
+    gap: 50px;
+}
+nav ul li{
+    text-decoration: none;
+    list-style-type: none;
+    color: black;
+    position: relative;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+nav ul li a:hover{
+    color: brown;
+}
+nav ul li::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: brown;
+    transition: width 0.3s ease;
+}
+nav ul li:hover::after{
+    width: 100%;
+}
+.cta button{
+    background-color: brown;
+    border: 0;
+    border-radius: 15px;
+    padding: 10px 30px;
+    color: white;
+}
+.hero{
+    min-height: 90vh;
+    background-image:url(Img/truckservicezcom-trucks-in-snow-4021311.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+.hero-section{
+    width: 90%;
+    margin: auto;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+.hero-text{
+    max-width: 800px;
+    color: white;
+}
+.hero-text h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+.hero-text p{
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.hero-button{
+    display: flex;
+    gap: 20px;
+}
+.hero-button button{
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero-button button:first-child{
+    background: brown;
+    color: white;
+}
+.hero-button button:last-child{
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+.about{
+    width: 100%;
+    padding: 40px 0;
+}
+
+.about-section{
+    width: 95%;
+    margin: auto;
+    display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.about-text{
+    flex: 1;
+    color: rgb(0, 0, 0);
+    padding: 40px;
+    border-radius: 20px;
+}
+.about-text h2{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.about-text p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+.about-img{
+    flex: 1;
+    display: flex;
     justify-content: center;
 }
-h1{
-    width: 90%;
+.about-img img{
+    width: 100%;
+    max-width: 950px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+.banner{
+    width: 100%;
+    min-height: 15vh;
+    background-image: url(Img/Gemini_Generated_Image_xtp1g0xtp1g0xtp1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.banner::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+.banner-section{
+    position: relative;
+    text-align: center;
+    color: rgba(253, 215, 215, 0.566);
+    padding: 20px;
+}
+.banner-section h2{
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+.grid{
+    width: 100%;
     margin: auto;
 }
-p{
-    width: 90%;
+.grid-section{
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    height: auto;
+    gap: 10px;
+    border-radius: 20px;
+}
+.sub-1{
+    background-image:url(Grid_Img/652234-taxi-1515420.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+}
+.sub-2{
+    background-image:url(Grid_Img/abdouj-package-4275116.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    grid-row: span 2;
+
+}
+.sub-3{
+    background-image:url(Grid_Img/kaipilger-foodora-3402507_1920.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+}
+.sub-4{
+    background-image:url(Grid_Img/tungart7-construction-8941880.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+}
+.sub-5{
+    background-image:url(Grid_Img/surprising_media-courier-6771892_1920.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    grid-row: span 2;
+}
+.sub-6{
+    background-image:url(Grid_Img/tungart7-construction-8941880.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 200px;
+}
+
+.mini-about {
+    width: 100%;
+    justify-self: center;
+    gap: 40px;
+}
+.mini-abt-sec{
+    width: 95%;
     margin: auto;
-    text-align: center;
-    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    
+}
+.mini-text {
+    flex: 1;
+}
+
+.mini-text h2 {
+    font-size: 2.2rem;
+    font-family: 'Montserrat', sans-serif;
+    color: brown;
+}
+
+.mini-text p {
+    font-size: 1.1rem;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: brown;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.mini-img {
+    flex: 1;
+}
+
+.mini-img img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
 }

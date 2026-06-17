@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.circle{
+    height: 70px;
+    width: 70px;
+    border-radius: 100%;
+    background-color: black;
+}
+.flex{
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    color: white;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    width: 90%;
+    margin: auto;
+}
+p{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    padding: 20px 0;
+}

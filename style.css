@@ -9,7 +9,9 @@ header{
     margin: auto;
     background-color: white;
     box-shadow: 0 5px 3px rgba(0, 0, 0, 0.1);
-    position: fixed;
+    position: sticky;
+    top: 0;
+    z-index: 50;
 }
 .nav-container{
     width: 90%;
@@ -26,6 +28,7 @@ header{
 .logo img {
     width: 40px;
     height: 40px;
+    background-color: white;
 }
 .logo h3{
     font-size: 20px;

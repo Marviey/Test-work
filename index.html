@@ -12,86 +12,230 @@
     <header>
         <div class="nav-container">
             <div class="logo">
-                <img src="./Logo/11235958-brand-7833518_1920.png" alt="logo">
-                <h3>ABC TC</h3>
+                <div class="logo-mark">TC</div>
+                <div>
+                    <h1>ABC TC</h1>
+                    <p>Transport & Logistics</p>
+                </div>
             </div>
-            <nav>
+
+            <button class="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="primary-nav">
                 <ul>
-                    <li><a href="#"><i class="fa-solid fa-house"></i>Home</a></li>
-                    <li><a href="#"><i class="fa-solid fa-circle-info"></i>About Us</a></li>
-                    <li><a href="#"><i class="fa-brands fa-yelp"></i> Services</a></li>
-                    <li><a href="#"><i class="fa-solid fa-address-book"></i>Contact Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-circle-info"></i> About</a></li>
+                    <li><a href="#services"><i class="fa-brands fa-yelp"></i> Services</a></li>
+                    <li><a href="#contact"><i class="fa-solid fa-address-book"></i> Contact</a></li>
                 </ul>
             </nav>
+
             <div class="cta">
-                <button>Book a ride</button>
+                <a href="#contact" class="btn primary">Book a ride</a>
             </div>
         </div>
     </header>
-    <section class="hero">
-        <div class="hero-section">
-            <div class="hero-text">
-                <h1>Reliable Transport & Logistics Solutions</h1>
-                <p>Fast, secure, and cost-effective transportation services for 
-                    businesses and individuals.</p>
-            </div>
-            <div class="hero-button">
-                <button>Get quote</button>
-                <button>Track shipment</button>
-            </div>
-        </div>
-    </section>
-<!-- About -->
-    <section class="about">
-        <div class="about-section">
-            <div class="about-text">
-                <h2>Driven by Reliability</h2>
-                <p>We are a reliable transport and logistics company 
-                    dedicated to delivering goods safely, quickly, and efficiently. 
-                    With a strong commitment to excellence, we ensure every shipment 
-                    reaches its destination on time and in perfect condition.<br>
-                    We move what matters. From small packages to large cargo, 
-                    we provide fast, secure, and affordable transport services designed to keep 
-                    your business running smoothly.
-                </p>
-            </div>
-            <div class="about-img">
-                <img src="./Img/planet_fox-truck-4933514.jpg" alt="truck">
-            </div>
-        </div>
-    </section>
-<!-- Banner -->
-    <section class="banner">
-        <div class="banner-section">
-            <h2>Fast. Safe. Reliable Transport Services You Can Trust</h2>
-        </div>
-    </section>
-    
-    <section class="grid">
-        <div class="grid-section">
-            <div class="sub-1"></div>
-            <div class="sub-2"></div>
-            <div class="sub-3"></div>
-            <div class="sub-4"></div>
-            <div class="sub-5"></div>
-        </div>
-    </section>
 
-    <section class="mini-about">
-        <div class="mini-abt-sec">
-            <div class="mini-img">
-                <img src="Img/5116225-subway-5623053.jpg" alt="Transport service image">
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Premium logistics for modern business</p>
+                <h1>Reliable Transport & Logistics Solutions</h1>
+                <p>Fast, secure, and cost-effective transportation services for businesses and individuals. We keep your operations moving with care and precision.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn primary">Get quote</a>
+                    <a href="#services" class="btn secondary">Track shipment</a>
+                </div>
             </div>
-            
-            <div class="mini-text">
-                <h2>We don’t just transport goods we transport people.</h2>
-                <p>
-                    Safe, reliable, and comfortable transport services for individuals,
-                    families, and businesses. Every journey matters to us.
-                </p>
-                <a href="#" class="btn">Learn More</a>
+        </section>
+
+        <section id="about" class="about">
+            <div class="section-heading">
+                <p class="eyebrow">About ABC TC</p>
+                <h2>Driven by reliability and safety</h2>
             </div>
-        </div>
-</section>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <p>We are a trusted transport and logistics company dedicated to moving goods safely, quickly, and efficiently. Our team focuses on delivering every shipment on time and in perfect condition.</p>
+                    <p>From small parcels to large cargo, we provide scalable and affordable services that support your business growth while preserving complete confidence in every delivery.</p>
+                </div>
+                <div class="image-placeholder">
+                    Image placeholder
+                </div>
+            </div>
+        </section>
+
+        <section class="banner">
+            <div class="banner-copy">
+                <h2>Fast. Safe. Reliable transport services you can trust.</h2>
+            </div>
+        </section>
+
+        <section id="services" class="feature-grid">
+            <div class="feature-card">
+                <div class="image-placeholder small">Image placeholder</div>
+                <h3>Local delivery</h3>
+                <p>Same-day and next-day service across city routes with dependable pickup times.</p>
+            </div>
+            <div class="feature-card">
+                <div class="image-placeholder small">Image placeholder</div>
+                <h3>Freight logistics</h3>
+                <p>Large cargo, warehousing, and long-haul shipments managed with customs-ready care.</p>
+            </div>
+            <div class="feature-card">
+                <div class="image-placeholder small">Image placeholder</div>
+                <h3>Rail & road</h3>
+                <p>Multi-modal transport solutions designed to connect your goods efficiently.</p>
+            </div>
+            <div class="feature-card">
+                <div class="image-placeholder small">Image placeholder</div>
+                <h3>Fleet management</h3>
+                <p>Professional drivers and modern vehicles ensure each trip is smooth and secure.</p>
+            </div>
+            <div class="feature-card">
+                <div class="image-placeholder small">Image placeholder</div>
+                <h3>Customer support</h3>
+                <p>Tracking, inquiries, and booking help available to keep every shipment transparent.</p>
+            </div>
+        </section>
+
+        <section class="mini-about">
+            <div class="mini-grid">
+                <div class="image-placeholder">
+                    Image placeholder
+                </div>
+                <div class="mini-copy">
+                    <p class="eyebrow">People-first transport</p>
+                    <h2>We don’t just transport goods — we transport people.</h2>
+                    <p>Safe, reliable, and comfortable travel options for individuals, families, and businesses. Every journey is important, and we design our service around your needs.</p>
+                    <a href="#contact" class="btn primary">Learn more</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-us">
+            <div class="section-heading">
+                <p class="eyebrow">Trusted across the region</p>
+                <h2>Why customers choose ABC TC</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <strong>98%</strong>
+                    <p>On-time deliveries across our entire fleet.</p>
+                </div>
+                <div class="stat-card">
+                    <strong>24/7</strong>
+                    <p>Support and tracking for every shipment, any time.</p>
+                </div>
+                <div class="stat-card">
+                    <strong>500+</strong>
+                    <p>Business customers served with secure logistics solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Connect with our team</p>
+                <h2>Contact ABC TC for transport services</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-details">
+                    <div class="contact-card">
+                        <h3>Office location</h3>
+                        <p>123 Cargo Lane, Logistics Park, Cityville</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Call us</h3>
+                        <p>+1 (234) 567-8900</p>
+                        <p>+1 (234) 567-8901</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Email</h3>
+                        <p>hello@abctc.com</p>
+                        <p>support@abctc.com</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service needed</label>
+                        <select id="service" name="service">
+                            <option>Choose service</option>
+                            <option>Local delivery</option>
+                            <option>Freight logistics</option>
+                            <option>Rail & road</option>
+                            <option>Fleet management</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your shipment"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Send request</button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="footer-block">
+                    <h3>ABC TC</h3>
+                    <p>Reliable transport and logistics for every business and individual. We move goods with care, speed, and confidence.</p>
+                </div>
+                <div class="footer-block">
+                    <h4>Quick links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <h4>Services</h4>
+                    <ul>
+                        <li>Local delivery</li>
+                        <li>Freight logistics</li>
+                        <li>Rail & road</li>
+                        <li>Fleet management</li>
+                    </ul>
+                </div>
+                <div class="footer-block">
+                    <h4>Contact</h4>
+                    <p>123 Cargo Lane, Cityville</p>
+                    <p>+1 (234) 567-8900</p>
+                    <p>hello@abctc.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ABC TC. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        const toggle = document.querySelector('.nav-toggle');
+        const nav = document.querySelector('.primary-nav');
+
+        toggle.addEventListener('click', () => {
+            nav.classList.toggle('open');
+            toggle.classList.toggle('active');
+        });
+    </script>
 </body>
 </html>
